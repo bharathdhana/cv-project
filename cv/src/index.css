@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Spectral:wght@600;700&display=swap');
+
+:root {
+  --bg: #f6f3ec;
+  --surface: #fffdfa;
+  --surface-strong: #ffffff;
+  --ink: #19221d;
+  --muted: #5a665f;
+  --line: #d9d3c8;
+  --brand: #0f766e;
+  --brand-strong: #115e59;
+  --highlight: #d97706;
+  --shadow-soft: 0 10px 30px rgba(17, 24, 39, 0.08);
+  --shadow-strong: 0 16px 40px rgba(17, 24, 39, 0.12);
+  --sans: 'Manrope', 'Segoe UI', sans-serif;
+  --serif: 'Spectral', Georgia, serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--sans);
+  background:
+    radial-gradient(circle at 15% 10%, rgba(15, 118, 110, 0.18), transparent 35%),
+    radial-gradient(circle at 88% 6%, rgba(217, 119, 6, 0.17), transparent 40%),
+    linear-gradient(180deg, #fbfaf6 0%, var(--bg) 100%);
+}
+
+#root {
+  min-height: 100svh;
+  padding: 28px 16px;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
